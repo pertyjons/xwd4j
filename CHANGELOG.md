@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-29
+
 ### Added
 
 - Read XWD version 7 files in all pixel layouts, byte orders and visual classes, and write 24-bit
@@ -19,3 +21,6 @@ All notable changes to this project are documented here. The format follows
   greyscale, fewer colours, black and white, and flattening of transparency.
 
 The API is not yet stable and may change in any 0.x release.
+
+[Unreleased]: https://github.com/pertyjons/xwd4j/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/pertyjons/xwd4j/releases/tag/v0.1.0

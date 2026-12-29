@@ -1,5 +1,6 @@
 # xwd4j
 
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.pertyjons/xwd4j)](https://central.sonatype.com/artifact/io.github.pertyjons/xwd4j)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 Reads and writes XWD (X11 window dump) and PNG images in pure Java 25. The main use is turning a
@@ -33,9 +34,6 @@ Maven:
     <version>0.1.0</version>
 </dependency>
 ```
-
-> Version 0.1.0 is not released yet. Until then, run `./gradlew publishToMavenLocal`, add
-> `mavenLocal()` to your repositories and use version `0.1.0-SNAPSHOT`.
 
 Projects with a `module-info.java` also need `requires io.github.pertyjons.xwd4j;`.
 
@@ -162,8 +160,9 @@ except the `real-*` files, which were taken with `xwd` itself. Coding rules are 
 ### Releasing
 
 1. Set `version` in `gradle.properties` to the release version without `-SNAPSHOT`.
-2. Update the version in this README, and remove the note about unreleased versions if it is there.
-3. Move the unreleased changes in `CHANGELOG.md` to a dated entry for the version.
+2. Update the version in this README.
+3. Move the unreleased changes in `CHANGELOG.md` to a dated entry for the version, and update the
+   links at the end.
 4. Commit and push, and wait for the `build` workflow to pass.
 5. Create a GitHub release with the tag `v<version>`. The `publish` workflow checks that the tag and
    version match, then builds, signs and publishes to Maven Central.
